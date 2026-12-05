@@ -132,11 +132,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796240366,
-        "narHash": "sha256-aQg7n2b1G7d0sdkMRWxYQg546Xtkz/K3hGKx8Lv8PRg=",
+        "lastModified": 1796449106,
+        "narHash": "sha256-Css6bfmKJE6OLdaEoA6rlNWu2WNWBkKPw5sd9Q11mNo=",
         "owner": "isabelroses",
         "repo": "izlix",
-        "rev": "3ae096c312cd8d2117aa30c423f1d92ec4c713a4",
+        "rev": "7e9755d93ef5e22630d32efcf883cd1f42f66fec",
         "type": "github"
       },
       "original": {
