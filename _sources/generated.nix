@@ -8,21 +8,21 @@
 {
   lix = {
     pname = "lix";
-    version = "c958d3cca954ceb58c9023ae4a0bda1a25548f71";
+    version = "cf93e375c154b1a6d51954401d2a320a34cbabfd";
     src = fetchFromGitHub {
       owner = "lix-project";
       repo = "lix";
-      rev = "c958d3cca954ceb58c9023ae4a0bda1a25548f71";
+      rev = "cf93e375c154b1a6d51954401d2a320a34cbabfd";
       fetchSubmodules = false;
-      sha256 = "sha256-9LNqiqrR/PP4wYLZi64i/1V8pg9MV8lT0Z2cpRBLgas=";
+      sha256 = "sha256-Zuq/BCMLrHsOMUYUYaP+qeOjtUCIkRmhp92qm49U8Ww=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-9LNqiqrR_PP4wYLZi64i_1V8pg9MV8lT0Z2cpRBLgas=/Cargo.lock";
+      lockFile = ./. + "/sha256-Zuq_BCMLrHsOMUYUYaP+qeOjtUCIkRmhp92qm49U8Ww=/Cargo.lock";
       outputHashes = {
         "zngur-0.10.0" = "sha256-pad2C+fXiyePnrkhDgRXgdmt7rxghEY4RW9al3qh7ko=";
       };
     };
-    date = "2026-12-08";
+    date = "2026-12-15";
   };
   nil = {
     pname = "nil";
