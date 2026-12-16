@@ -8,16 +8,16 @@
 {
   lix = {
     pname = "lix";
-    version = "cf93e375c154b1a6d51954401d2a320a34cbabfd";
+    version = "cf4ca76e45f62b9ca9c736fde89fb12ba868e8a1";
     src = fetchFromGitHub {
       owner = "lix-project";
       repo = "lix";
-      rev = "cf93e375c154b1a6d51954401d2a320a34cbabfd";
+      rev = "cf4ca76e45f62b9ca9c736fde89fb12ba868e8a1";
       fetchSubmodules = false;
-      sha256 = "sha256-Zuq/BCMLrHsOMUYUYaP+qeOjtUCIkRmhp92qm49U8Ww=";
+      sha256 = "sha256-H7M9DYlqTLC5l6Tb50syXQ4wRmn4KmUtwhrE7gRlYXU=";
     };
     cargoLock."Cargo.lock" = {
-      lockFile = ./. + "/sha256-Zuq_BCMLrHsOMUYUYaP+qeOjtUCIkRmhp92qm49U8Ww=/Cargo.lock";
+      lockFile = ./. + "/sha256-H7M9DYlqTLC5l6Tb50syXQ4wRmn4KmUtwhrE7gRlYXU=/Cargo.lock";
       outputHashes = {
         "zngur-0.10.0" = "sha256-pad2C+fXiyePnrkhDgRXgdmt7rxghEY4RW9al3qh7ko=";
       };
